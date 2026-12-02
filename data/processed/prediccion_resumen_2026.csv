@@ -1,0 +1,26 @@
+departamento,zona,lat,lon,prob_media_2026,semanas_alerta,casos_dengue_2026_hasta_SE33
+Piura,Costa norte,-5.1945,-80.6328,0.7684,47.0,8958.0
+Lambayeque,Costa norte,-6.7714,-79.8409,0.7422,46.0,4389.0
+Tumbes,Costa norte,-3.5669,-80.4515,0.678,40.0,1245.0
+La Libertad,Costa norte,-8.1116,-79.0288,0.6709,43.0,6355.0
+Junín,Sierra y selva alta,-12.0651,-75.2049,0.6531,46.0,1519.0
+Cusco,Sierra y selva alta,-13.532,-71.9675,0.5977,39.0,392.0
+Ica,Costa centro y sur,-14.0678,-75.7286,0.5737,32.0,526.0
+Huánuco,Sierra y selva alta,-9.9306,-76.2422,0.5706,41.0,513.0
+San Martín,Amazonía,-6.0342,-76.9717,0.5525,33.0,7000.0
+Ayacucho,Sierra y selva alta,-13.1588,-74.2239,0.5483,30.0,73.0
+Cajamarca,Sierra y selva alta,-7.1638,-78.5003,0.4934,26.0,436.0
+Amazonas,Amazonía,-6.2317,-77.869,0.4928,18.0,2456.0
+Madre de Dios,Amazonía,-12.5933,-69.1891,0.4869,16.0,1400.0
+Loreto,Amazonía,-3.7491,-73.2538,0.4645,16.0,2748.0
+Lima,Costa centro y sur,-12.0464,-77.0428,0.4302,9.0,4793.0
+Ucayali,Amazonía,-8.3791,-74.5539,0.429,12.0,2967.0
+Áncash,Costa centro y sur,-9.5278,-77.5278,0.4102,12.0,259.0
+Callao,Costa centro y sur,-12.0566,-77.1181,0.328,0.0,325.0
+Pasco,Sierra y selva alta,-10.6864,-76.2625,0.2594,0.0,275.0
+Huancavelica,Sierra y selva alta,-12.7861,-74.976,0.1094,0.0,
+Apurímac,Sierra y selva alta,-13.6339,-72.8814,0.0479,0.0,9.0
+Tacna,Costa centro y sur,-18.0146,-70.2536,0.0379,0.0,
+Puno,Sierra y selva alta,-15.8402,-70.0219,0.0292,0.0,29.0
+Moquegua,Costa centro y sur,-17.1934,-70.9348,0.017,0.0,
+Arequipa,Costa centro y sur,-16.3989,-71.535,0.0141,0.0,2.0
